@@ -1,22 +1,34 @@
 import java.nio.charset.StandardCharsets;
-
+import java.util.ArrayList;
+import java.util.List;
 public class AgentRunner {
 
     public static String runAgent(
             String agentName, String prompt)
             throws Exception {
 
-        ProcessBuilder pb = new ProcessBuilder(
-            "cmd.exe", "/c",
-            "copilot",
-            "--agent", agentName,
-            "--prompt", prompt,
-            "--silent",
-            "--allow-tool=read",
-            "--allow-tool=search",
-            "--deny-tool=write",
-            "--deny-tool=shell"
-        );
+       boolean isWindows = System.getProperty("os.name")
+        .startsWith("Windows");
+
+List<String> command = new ArrayList<>();
+
+if (isWindows) {
+    command.add("cmd.exe");
+    command.add("/c");
+}
+
+command.addAll(List.of(
+    "copilot",
+    "--agent", agentName,
+    "--prompt", prompt,
+    "--silent",
+    "--allow-tool=read",
+    "--allow-tool=search",
+    "--deny-tool=write",
+    "--deny-tool=shell"
+));
+
+ProcessBuilder pb = new ProcessBuilder(command);
 
         pb.redirectError(ProcessBuilder.Redirect.INHERIT);
 
