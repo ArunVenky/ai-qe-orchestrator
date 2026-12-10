@@ -1,0 +1,38 @@
+[
+    {
+        "taskId": "TASK-001",
+        "agent": "qa-agent",
+        "capability": "test-case-generation",
+        "prompt": "Generate functional test cases for login."
+    },
+    {
+        "taskId": "TASK-002",
+        "agent": "qa-agent",
+        "capability": "api-test-generation",
+        "prompt": "Generate API test cases for checkout."
+    },
+    {
+        "taskId": "TASK-003",
+        "agent": "qa-agent",
+        "capability": "test-data-generation",
+        "prompt": "Generate test data for login."
+    },
+    {
+        "taskId": "TASK-004",
+        "agent": "qa-agent",
+        "capability": "requirement-analysis",
+        "prompt": "Analyze login requirements."
+    },
+    {
+        "taskId": "TASK-005",
+        "agent": "qa-agent",
+        "capability": "failure-analysis",
+        "prompt": "Analyze checkout failure logs."
+    },
+    {
+        "taskId": "TASK-006",
+        "agent": "qa-agent",
+        "capability": "defect-reporting",
+        "prompt": "Generate a defect report from the existing checkout failure log."
+    }
+]

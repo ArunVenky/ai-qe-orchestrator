@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Java and Gradle
+.gradle/
+build/
+target/
+out/
+*.class
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE files
+.idea/
+.vscode/
+
+# Generated logs and reports
+*.log
+reports/
+test-results/
+results/
+
+# OS files
+.DS_Store
+Thumbs.db

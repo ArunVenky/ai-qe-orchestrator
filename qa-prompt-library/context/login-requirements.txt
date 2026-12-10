@@ -1,0 +1,6 @@
+REQ-001: Users must log in using email and password.
+REQ-002: Password must contain at least 8 characters.
+REQ-003: Account is locked after 5 consecutive failed attempts.
+REQ-004: Account remains locked for 15 minutes.
+REQ-005: MFA is mandatory for administrator accounts.
+REQ-006: Session expires after 30 minutes of inactivity.

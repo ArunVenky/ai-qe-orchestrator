@@ -1,0 +1,13 @@
+Recent changes:
+
+1. POST /api/orders now supports a maximum quantity of 100.
+2. Orders with a quantity less than 1 or greater than 100 
+   must return HTTP 400.
+3. A new mandatory field "customerId" has been introduced.
+4. Duplicate order requests must return HTTP 409.
+5. Unauthorized requests must return HTTP 401.
+6. Successful order creation must return HTTP 201.
+7. A new optional field "discountCode" has been introduced.
+8. Invalid discount codes must return HTTP 400.
+9. Existing orders must remain unaffected by these changes.
+10. The response now includes a unique "orderId".
